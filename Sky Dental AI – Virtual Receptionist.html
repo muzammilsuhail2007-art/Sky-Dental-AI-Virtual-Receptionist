@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sky Dental AI Demo</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:sans-serif;">
+
+  <h1>Sky Dental AI Receptionist</h1>
+  <p>Click the button and allow microphone to talk to the AI.</p>
+
+  <button onclick="startCall()" style="padding: 15px 25px; font-size: 18px;">
+    Start Call
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/@vapi-ai/web/dist/index.min.js"></script>
+  <script>
+    // Your Public API Key from Vapi
+    const vapi = new Vapi("6f913471-8650-423b-ac52-f086a96eb3b6");
+
+    function startCall() {
+      // Your Agent ID from Vapi
+      vapi.start("dbc20d6b-d089-4eb6-9b3c-c4deebc75e16");
+    }
+  </script>
+
+</body>
+</html>
